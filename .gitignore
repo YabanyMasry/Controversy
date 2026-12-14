@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Production build & TypeScript incremental cache
+dist/
+*.tsbuildinfo
+
+# Local environment secrets (keep .env.example committed)
+.env
+.env.local
+.env.*.local
+
+# Vercel & editor artifacts
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
